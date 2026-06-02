@@ -1,0 +1,319 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  padding: 25px;
+  background-image: url(../images/background-ut.jpeg);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+  color: chocolate;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #666;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu {
+  margin-bottom: 20px;
+}
+
+.menu button {
+  border: none;
+  padding: 12px 20px;
+  margin-right: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #e0e0e0;
+  transition: 0.3s;
+}
+
+.menu button:hover {
+  background: #d6d6d6;
+}
+
+.menu button.active {
+  background: darkgoldenrod;
+  color: white;
+}
+
+/* DASHBOARD LAYOUT*/
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.left-panel {
+  position: sticky;
+  top: 20px;
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/*  CARD */
+.order-form,
+.summary-box,
+.search-box,
+.table-container,
+.tracking-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/*  FORM */
+
+.order-form h3 {
+  color: #1565c0;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e3f2fd;
+  padding-bottom: 10px;
+}
+
+.order-form div {
+  margin-bottom: 15px;
+}
+
+.order-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d5dbe1;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+.error-text {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/*  BUTTON */
+
+.btn-primary,
+.btn-secondary,
+.btn-danger {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  padding: 10px 16px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #1976d2;
+}
+
+.btn-primary:hover {
+  background: #1259a7;
+}
+
+.btn-secondary {
+  background: #757575;
+}
+
+.btn-secondary:hover {
+  background: #5c5c5c;
+}
+
+.btn-danger {
+  background: #d32f2f;
+}
+
+.btn-danger:hover {
+  background: #b71c1c;
+}
+
+/* SUMMARY*/
+
+.summary-box {
+  display: flex;
+  gap: 30px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-item span {
+  color: #777;
+  font-size: 13px;
+}
+
+.summary-item strong {
+  color: #1565c0;
+  font-size: 24px;
+}
+
+/*SEARCH */
+
+.search-box input {
+  width: 100%;
+}
+
+/* TABLE */
+
+.table-header {
+  margin-bottom: 15px;
+}
+
+.table-header h3 {
+  color: darkgoldenrod;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table thead {
+  background: darkolivegreen;
+  color: whitesmoke;
+}
+
+table th {
+  padding: 14px;
+  text-align: left;
+}
+
+table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+table tbody tr {
+  transition: 0.2s;
+}
+
+table tbody tr:hover {
+  background: #f1f8ff;
+}
+
+/* STATUS BADGES */
+
+.status-aman {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.status-menipis {
+  background: #fff3e0;
+  color: #ef6c00;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.status-kosong {
+  background: #ffebee;
+  color: #c62828;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* MODAL */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  width: 450px;
+  max-width: 90%;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.modal-footer {
+  text-align: right;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .left-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .menu button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .summary-box {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

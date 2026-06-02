@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Informasi Bahan Ajar UT</title>
+    <link rel="stylesheet" href="Asset/CSS/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <header>
+        <h1>Sistem Informasi Bahan Ajar Universitas Terbuka</h1>
+        <p><b>pemrograman berbasis web - Tugas 3 Vue JS</b></p>
+      </header>
+
+      <nav class="menu">
+        <button :class="{active: tab==='stok'}" @click="tab='stok'">
+          Manajemen Stok
+        </button>
+        <button :class="{active: tab==='tracking'}" @click="tab='tracking'">
+          Tracking DO
+        </button>
+      </nav>
+
+      <!--tabel stock-->
+      <stock-table
+        v-if="tab==='stok'"
+        :stok-list="stokList"
+        :upbjj-list="upbjjList"
+        :kategori-list="kategoriList"
+      >
+      </stock-table>
+
+      <!--halaman tracking-->
+      <do-tracking
+        v-if="tab==='tracking'"
+        :tracking-list="trackingList"
+        :paket-list="paketList"
+        :pengiriman-list="pengirimanList"
+      >
+      </do-tracking>
+    </div>
+
+    <!-- api service -->
+    <script src="js/service/api.js"></script>
+
+    <!-- komponen js-->
+    <script src="js/component/status-badges.js"></script>
+    <script src="js/component/app-modal.js"></script>
+    <script src="js/component/order-form.js"></script>
+    <script src="js/component/stock-table.js"></script>
+    <script src="js/component/do-tracking.js"></script>
+
+    <!-- rooting -->
+    <script src="js/app.js"></script>
+  </body>
+</html>
